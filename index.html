@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-title {
+            border-bottom: 2px solid #eaecef;
+            padding-bottom: 8px;
+            color: #4a5568;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+        .info-item {
+            margin-bottom: 10px;
+        }
+        .info-label {
+            font-weight: bold;
+            display: inline-block;
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+    <h1>个人简历</h1>
+    <img src="Tom.jpeg" alt="个人照片" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover;">
+</div>
+        
+        <div class="section">
+            <h2 class="section-title">基本信息</h2>
+            <div class="info-item">
+                <span class="info-label">姓名:</span> 张军辉
+            </div>
+            <div class="info-item">
+                <span class="info-label">性别:</span> 男
+            </div>
+            <div class="info-item">
+                <span class="info-label">年龄:</span> 21
+            </div>
+            <div class="info-item">
+                <span class="info-label">家乡:</span> 广东省罗定市
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">教育背景</h2>
+            <div class="info-item">
+                <span class="info-label">大学:</span> 广东科学技术职业学院
+            </div>
+            <div class="info-item">
+                <span class="info-label">专业:</span> 人工智能技术应用
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">技术特长</h2>
+            <div class="info-item">
+                <span class="info-label">前端:</span> Vue框架
+            </div>
+            <div class="info-item">
+                <span class="info-label">后端:</span> Python
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">兴趣爱好</h2>
+            <p>旅游、打游戏、打羽毛球</p>
+        </div>
+    </div>
+
+    <script>
+        // 可以在这里添加交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('简历加载完成');
+        });
+    </script>
+</body>
+</html>
